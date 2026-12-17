@@ -1,1 +1,93 @@
 
+/* Sweet Pink Diary */
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #fff8fb !important;
+  color: #806674 !important;
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  line-height: 1.9;
+}
+
+/* Links */
+a {
+  color: #d783a5 !important;
+  text-decoration: none !important;
+  transition: .2s;
+}
+
+a:hover {
+  color: #b9638b !important;
+}
+
+/* Separators */
+hr {
+  border: 0 !important;
+  border-top: 1px dashed #eac5d5 !important;
+  margin: 20px 0 !important;
+}
+
+/* Quotes */
+blockquote {
+  background: #fff0f6 !important;
+  border-left: 3px solid #e6a9c3 !important;
+  border-radius: 0 12px 12px 0;
+  padding: 10px 14px !important;
+  color: #a77c91 !important;
+}
+
+/* Form elements */
+button,
+input[type="submit"] {
+  background: #f8dce8 !important;
+  color: #96677c !important;
+  border: 1px solid #edc4d5 !important;
+  border-radius: 20px !important;
+  padding: 7px 14px !important;
+}
+
+input,
+textarea,
+select {
+  background: #fffafd !important;
+  color: #806674 !important;
+  border: 1px solid #efd3df !important;
+  border-radius: 9px !important;
+  padding: 7px !important;
+}
+
+/* Tables */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-color: #f0d5e0 !important;
+}
+
+th {
+  background: #fceaf1 !important;
+  color: #bd7896 !important;
+}
+
+td {
+  border-color: #f2dce5 !important;
+}
+
+/* Text decoration */
+strong, b {
+  color: #c8789b;
+}
+
+mark {
+  background: #ffe1ed;
+  color: #96677c;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+
+::selection {
+  background: #f5ccdc;
+  color: #80566b;
+}
