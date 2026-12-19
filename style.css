@@ -68,3 +68,70 @@ h1::after {
   color: #88709d;
 }
 
+
+/* Rounded Romantic Theme */
+
+@media screen {
+  body.board-white {
+    font-family: "M PLUS Rounded 1c",
+      "Hiragino Maru Gothic ProN",
+      "Yu Gothic", sans-serif !important;
+    background: #fff5f9 !important;
+    color: #665365;
+  }
+
+  body.board-white #postList .post {
+    background: #fffafd;
+    border: 1px solid #f2d5e2;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 14px 0;
+    box-shadow: 0 3px 10px rgba(190, 125, 160, .07);
+  }
+
+  body.board-white #postList .post-head {
+    border-bottom: 1px dashed #edc6d9;
+    padding-bottom: 9px;
+    margin-bottom: 12px;
+  }
+
+  body.board-white .post-no {
+    color: #b98aaa;
+  }
+
+  body.board-white .name {
+    color: #cb719b;
+    font-weight: 700;
+  }
+
+  body.board-white .time {
+    color: #c5a9b9;
+    font-size: 11px;
+  }
+
+  body.board-white .post-body {
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    color: #665365;
+  }
+
+  body.board-white .comment-text {
+    color: #d16b9b;
+  }
+
+  body.board-white .quote-text {
+    color: #88709d;
+  }
+
+  body.board-white .anchor {
+    color: #c8759c;
+  }
+
+  body.board-white .post-actions {
+    font-size: 11px;
+    color: #c5a9b9;
+  }
+}
+
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
