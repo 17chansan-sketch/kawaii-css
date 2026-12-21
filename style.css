@@ -2,6 +2,8 @@
 /* H x R - OUR LITTLE WORLD */
 /* Pink Romance x Dark Purple */
 
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap');
+
 :root {
   --pink: #e9a9c5;
   --light-pink: #fbeaf2;
@@ -59,6 +61,7 @@ blockquote {
 }
 
 /* Romantic accents */
+
 h1, h2, h3 {
   color: #c8759c;
 }
@@ -67,7 +70,6 @@ h1::after {
   content: " ♡";
   color: #88709d;
 }
-
 
 /* Rounded Romantic Theme */
 
@@ -80,19 +82,26 @@ h1::after {
     color: #665365;
   }
 
+  /* Post cards: compact */
   body.board-white #postList .post {
-    background: #fffafd;
+    background: #fffafd !important;
     border: 1px solid #f2d5e2;
     border-radius: 15px;
-    padding: 15px;
-    margin: 14px 0;
+    padding: 8px 12px !important;
+    margin: 8px 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    box-sizing: border-box !important;
     box-shadow: 0 3px 10px rgba(190, 125, 160, .07);
   }
 
+  /* Header */
   body.board-white #postList .post-head {
     border-bottom: 1px dashed #edc6d9;
-    padding-bottom: 9px;
-    margin-bottom: 12px;
+    padding: 0 0 5px !important;
+    margin: 0 0 6px !important;
+    min-height: 0 !important;
+    height: auto !important;
   }
 
   body.board-white .post-no {
@@ -109,11 +118,16 @@ h1::after {
     font-size: 11px;
   }
 
+  /* Post text */
   body.board-white .post-body {
     font-family: "M PLUS Rounded 1c", sans-serif;
     font-size: 14px;
-    line-height: 2;
+    line-height: 1.55 !important;
     color: #665365;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
   }
 
   body.board-white .comment-text {
@@ -131,7 +145,6 @@ h1::after {
   body.board-white .post-actions {
     font-size: 11px;
     color: #c5a9b9;
+    margin-top: 5px !important;
   }
 }
-
-<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
